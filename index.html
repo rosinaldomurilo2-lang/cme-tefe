@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CME Tefé – AM</title>
+
+<style>
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(90deg, #0b3d91, #0a6c3d);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+header img {
+  width: 120px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  background: #0b3d91;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  padding: 12px 15px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background: #0a6c3d;
+}
+
+.banner {
+  background: url('https://images.unsplash.com/photo-1588072432836-e10032774350') no-repeat center;
+  background-size: cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.banner h1 {
+  background: rgba(0,0,0,0.6);
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+section {
+  padding: 40px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h2 {
+  color: #0b3d91;
+  border-bottom: 3px solid #0a6c3d;
+  padding-bottom: 10px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.btn {
+  background: #0b3d91;
+  color: white;
+  padding: 8px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #0a6c3d;
+}
+
+/* GALERIA */
+
+.galeria{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:15px;
+  margin-top:20px;
+}
+
+.galeria img{
+  width:100%;
+  height:160px;
+  object-fit:cover;
+  border-radius:10px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.2);
+  transition:0.3s;
+}
+
+.galeria img:hover{
+  transform:scale(1.03);
+}
+
+footer {
+  background: #0b3d91;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+  <img src="logo.png" alt="Logo CME">
+
+  <h1>Conselho Municipal de Educação de Tefé – AM</h1>
+
+  <p>Decreto nº 183/2025 de 05 de dezembro de 2025</p>
+
+</header>
+
+<nav>
+
+  <a href="#home">Início</a>
+  <a href="#sobre">Sobre</a>
+  <a href="#conselho">Conselho</a>
+  <a href="#documentos">Atas</a>
+  <a href="#legislacao">Leis</a>
+  <a href="#galeria">Galeria</a>
+  <a href="#contato">Contato</a>
+
+</nav>
+
+<div class="banner" id="home">
+
+  <h1>
+    Transparência, Participação e Qualidade na Educação Pública
+  </h1>
+
+</div>
+
+<section id="sobre">
+
+  <h2>Sobre o CME</h2>
+
+  <p>
+    O Conselho Municipal de Educação de Tefé – AM é um órgão colegiado de caráter normativo,
+    consultivo deliberativo e fiscalizador, responsável por acompanhar e orientar as políticas públicas educacionais do município.
+  </p>
+
+</section>
+
+<section id="conselho">
+
+  <h2>Composição do Conselho</h2>
+
+  <div class="card">
+
+    <strong>Presidente:</strong> Odimar Lorenset<br><br>
+
+    <strong>Vice-Presidente:</strong> Síntia Oliveira Araújo da Costa
+
+  </div>
+
+  <div class="grid">
+
+    <div class="card"><strong>SEMED</strong><br>
+    Titular: Gracilene Mendonça da Silva<br>
+    Suplente: Aluizio Mendes de Souza</div>
+
+    <div class="card"><strong>Docentes – Ensino Público Municipal</strong><br>
+    Titular: Dijair Nery de Souza<br>
+    Suplente: Ana Paula Passos Santos</div>
+
+    <div class="card"><strong>Docentes – Ensino Público Estadual</strong><br>
+    Titular: Heloisa Eneida Barreto Coelho<br>
+    Suplente: Iberson Mendes da Costa</div>
+
+    <div class="card"><strong>Docentes – Educação Infantil Privado</strong><br>
+    Titular: Karla Nunes de Oliveira<br>
+    Suplente: Raimunda de Lima Almeida Araújo</div>
+
+    <div class="card"><strong>Pais – Rede Municipal</strong><br>
+    Titular: Luciana Nery de Souza<br>
+    Suplente: Ana Máglia da Costa</div>
+
+    <div class="card"><strong>Pais – Rede Estadual</strong><br>
+    Titular: Sintia Oliveira Araújo da Costa<br>
+    Suplente: Raimundo Nonato Garcia dos Santos</div>
+
+    <div class="card"><strong>Classe Estudantil – Rede Municipal</strong><br>
+    Titular: Fábio Junior Azevedo da Silva<br>
+    Suplente: Amanda Gomes Florindo</div>
+
+    <div class="card"><strong>Classe Estudantil – Rede Estadual</strong><br>
+    Titular: Charly Oliveira Dias<br>
+    Suplente: Lucas Carlos da Silva Nascimento</div>
+
+    <div class="card"><strong>IFAM</strong><br>
+    Titular: Mateus José dos Santos<br>
+    Suplente: José Vitor Ferreira Sousa</div>
+
+    <div class="card"><strong>Escolas Técnicas</strong><br>
+    Titular: André da Costa Neto<br>
+    Suplente: Silmara Martins de Freitas</div>
+
+    <div class="card"><strong>Universidades Privadas</strong><br>
+    Titular: Taís Karolyne Egês da Silva<br>
+    Suplente: Rafael Carvalho Justo</div>
+
+    <div class="card"><strong>Discentes CEST/UEA</strong><br>
+    Titular: Rosinaldo da Silva Coelho<br>
+    Suplente: Christiano da Silva Fonseca</div>
+
+    <div class="card"><strong>Docentes CEST/UEA</strong><br>
+    Titular: Odimar Lorenset<br>
+    Suplente: Renato Regis Barroso</div>
+
+    <div class="card"><strong>SINTEAM</strong><br>
+    Titular: Dalyaneide Cruz das Chagas<br>
+    Suplente: Sônia Maria Pereira Soles</div>
+
+    <div class="card"><strong>ACPIMSA</strong><br>
+    Titular: Mário Jorge Moraes<br>
+    Suplente: Genivaldo Rosendo Bastos</div>
+
+    <div class="card"><strong>Conselho Tutelar</strong><br>
+    Titular: Sidonei da Silva Araújo<br>
+    Suplente: Lucicleide de Oliveira Lopes</div>
+
+  </div>
+
+</section>
+
+<section id="documentos">
+
+  
+  <div class="card">
+
+    Lei da Educação Municipal
+
+    <br><br>
+
+    <a href="LEIS DIGITALIZADAS/lei_educacao.pdf"
+       target="_blank"
+       class="btn">
+
+       📄 Abrir PDF
+
+    </a>
+
+  </div>
+
+</section>
+
+<section id="legislacao">
+
+  <h2>Leis e Normas</h2>
+
+  <div class="card">
+
+    Lei da Educação Municipal
+
+    <br><br>
+
+    <a href="LEIS DIGITALIZADAS/lei_educacao.pdf"
+       target="_blank"
+       class="btn">
+
+       📄 Abrir PDF
+
+    </a>
+
+  </div>
+
+</section>
+
+<!-- GALERIA -->
+
+<section id="galeria">
+
+  <h2>Galeria de Fotos das Visitas</h2>
+
+  <div class="galeria">
+
+    <img src="fotos visitas/visitas (1).jpeg">
+
+    <img src="fotos visitas/visitas (2).jpeg">
+
+    <img src="fotos visitas/visitas (3).jpeg">
+
+    <img src="fotos visitas/visitas (4).jpeg">
+
+    <img src="fotos visitas/visitas (5).jpeg">
+
+    <img src="fotos visitas/visitas (6).jpeg">
+
+    <img src="fotos visitas/visitas (7).jpeg">
+
+    <img src="fotos visitas/visitas (8).jpeg">
+
+    <img src="fotos visitas/visitas (9).jpeg">
+
+    <img src="fotos visitas/visitas (10).jpeg">
+
+    <img src="fotos visitas/visitas (11).jpeg">
+
+    <img src="fotos visitas/visitas (12).jpeg">
+
+    <img src="fotos visitas/visitas (13).jpeg">
+
+    <img src="fotos visitas/visitas (14).jpeg">
+
+    <img src="fotos visitas/visitas (15).jpeg">
+
+    <img src="fotos visitas/visitas (16).jpeg">
+
+    <img src="fotos visitas/visitas (17).jpeg">
+
+    <img src="fotos visitas/visitas (18).jpeg">
+
+    <img src="fotos visitas/visitas (19).jpeg">
+
+    <img src="fotos visitas/visitas (20).jpeg">
+
+    <img src="fotos visitas/visitas (21).jpeg">
+
+    <img src="fotos visitas/visitas (22).jpeg">
+
+    <img src="fotos visitas/visitas (23).jpeg">
+
+    <img src="fotos visitas/visitas (24).jpeg">
+
+  </div>
+
+</section>
+
+<section id="contato">
+
+  <h2>Contato</h2>
+
+  <p>Email: cme10tefe@gmail.com</p>
+
+  <p>Tefé – AM</p>
+
+</section>
+
+<footer>
+
+  <p>© 2026 Conselho Municipal de Educação de Tefé – AM</p>
+
+</footer>
+
+</body>
+</html>
